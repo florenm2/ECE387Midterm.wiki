@@ -5,7 +5,7 @@ I bought a pair of RGB Shades and altered them to respond to music!
 
 Video Clips of the glasses in action can be found at these links.  
 https://youtu.be/sk2wwgkvWjA  
-https://youtu.be/JY74wqJF-IU  
+https://youtu.be/VhTfJnbv22w
 https://youtu.be/_OBXDdexKuk
 
 ##Navigating this GitHub Project
