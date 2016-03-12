@@ -3,6 +3,11 @@
 
 I bought a pair of RGB Shades and altered them to respond to music!
 
+Video Clips of the glasses in action can be found at these links.
+https://youtu.be/sk2wwgkvWjA  
+https://youtu.be/JY74wqJF-IU 
+https://youtu.be/_OBXDdexKuk
+
 ##Steps
 I began by ordering the RGB Shades and learning how they work: playing around with the buttons, reading up on functionality, learning how to use the Arduino IDE to program the glasses.
 
@@ -10,16 +15,18 @@ I then ordered the Audio Sensor. Many audio sensors can be used for this project
 
 When the sensor came, I soldered the sensor to the I/O pins of the RGB Shades circuit. 
 
-Then, I began to code. As you can see from the coding files, the code is an edited version of code I found in online documentation. I edited certain effects to fit how I wanted it to look and respond and I altered brightness and timing values to fit to my specific shades.
+Then, I began to code. As you can see from the coding files, the code is an edited version of code I found in online documentation. The documentation is included in this project documentation and can also be found [here](http://docs.macetech.com/doku.php/shades_audio_sensor). I edited certain effects to fit how I wanted it to look and respond and I altered brightness and timing values to fit to my specific shades.
 ##Sources
 The RGB Shades can be purchased here [hackaday.com](http://store.hackaday.com/products/rgb-shades-kit-v2), or for a slightly cheaper and less developed pair, they can be found here [macetech.com](http://macetech.com/store/index.php?main_page=product_info&cPath=14&products_id=60). 
 
 The audio sensor can be found at the following link: [Audio Sensor](http://macetech.com/store/index.php?main_page=product_info&cPath=15&products_id=61). This audio sensor is built specifically for products like this and tutorials can be found on how to use this sensor with various projects. I found documentation on using this sensor with the RGB Shades and used the supplied code for my project, altering methods and syntax to work with my glasses and simplify the code.
 
-Several websites helped me understand everything. I highly recommend these sites to anyone pursuing this project. 
-[Understanding the chip](http://tronixstuff.com/2013/01/31/tutorial-arduino-and-the-msgeq7-spectrum-analyzer/)
-[Arduino code - working with Switch Cases](https://www.arduino.cc/en/Reference/SwitchCase)
-[Colors](https://github.com/FastLED/FastLED/wiki/FastLED-HSV-Colors)
+Several websites helped me understand everything. I highly recommend these sites to anyone pursuing this project.  
+ 
+[Understanding the chip](http://tronixstuff.com/2013/01/31/tutorial-arduino-and-the-msgeq7-spectrum-analyzer/)  
+[Arduino code - working with Switch Cases](https://www.arduino.cc/en/Reference/SwitchCase)  
+[Understanding Colors](https://github.com/FastLED/FastLED/wiki/FastLED-HSV-Colors)  
+[Understanding ACG](http://www.electroschematics.com/248/automatic-gain-control-agc/)
 
 
 ##Requirements
