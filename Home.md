@@ -8,6 +8,9 @@ https://youtu.be/sk2wwgkvWjA
 https://youtu.be/JY74wqJF-IU  
 https://youtu.be/_OBXDdexKuk
 
+##Navigating this GitHub Project
+My final code is in the "master" branch. The original RGB Shades code is in the branch titled OriginalRGBShades and the original Audio Sensor code is in the branch titled OriginalAudioFiles. 
+
 ##Steps
 I began by ordering the RGB Shades and learning how they work: playing around with the buttons, reading up on functionality, learning how to use the Arduino IDE to program the glasses.
 
